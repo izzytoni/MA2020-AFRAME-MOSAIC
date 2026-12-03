@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My A-Frame Experiment</title>
+
+  <!-- Loads the A-Frame library -->
+  <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
+</head>
+
+<body>
+
+  <a-scene>
+
+    <!-- Surrounding background -->
+    <a-sky color="#DDE6EE"></a-sky>
+
+    <!-- Ground -->
+    <a-plane
+      position="0 0 -4"
+      rotation="-90 0 0"
+      width="9"
+      height="9"
+      color="#0D1E38">
+    </a-plane>
+
+    <!--
+     Main cube  (Hidden Code from Namazi)
+    <a-box
+      position="0 1.5 -4"
+      color="#2B487A">
+    </a-box>
+
+     Main cube 2 
+     <a-box
+      position="0 1.5 -1s"
+      color="#8DB5F2">
+    </a-box> 
+    
+    borders = 
+    Simple outline so the cube edges are easy to recognise 
+    <a-box
+      position="0  1.5 -4"
+      scale="1.03 1.03 1.03"
+      material="color: white; wireframe: true">
+    </a-box>
+
+      Simple outline so the cube edges are easy to recognise 2
+    <a-box
+      position="0  1.5 -1ss"
+      scale="1.03 1.03 1.03"
+      material="color: white; wireframe: trues">
+    </a-box>-->
+
+    <!-- 9 Individual Cubes -->
+    <a-box position="-1 3 -4" color="#404805"></a-box> <!--Olive Green-->
+    <a-box position="1 3 -4" color="#16E4AC"></a-box> <!--Bright Mint-->
+    <a-box position="-1 3 -2" color="#598722"></a-box> <!--Moss Green-->
+    <a-box position="1 2 -2" color="#9EDE03"></a-box> <!--Lime Green-->
+    <a-box position="-1 2 -1" color="#8AC4AF"></a-box> <!--Pastel Sage-->
+    <a-box position="1 2 -1" color="#9E6056"></a-box> <!--Terracotta-->
+    <a-box position="-1 1 0" color="#2BD296"></a-box> <!--Emerald Mint-->
+    <a-box position="1 1 0" color="#BA3293"></a-box> <!--Magenta-->
+    <a-box position="0 1 -3" color="#42E8B4"></a-box> <!--Turquoise-->
+
+   
+
+    
+
+<a-assets>
+  <audio id="mysound" src="assets/whimsysound.wav" preload="auto"></audio>
+</a-assets>
+
+<a-sound
+  src="#mysound"
+  autoplay="true"
+  loop="true"
+  position="0 1.5 -4">
+
+ </a-sound>
+
+
+  </a-scene>
+
+</body>
+
+</html>
+
+
+<!-- Goal
+  Create a 3 x 3 3D Sculpture made up of unique image and mosaic. Potentially use proximty to trigger different sounds and animations. 
+  Use A-Frame to create a VR experience where users can explore the sculpture from different angles and interact with it. 
+  onsider adding lighting effects and textures to enhance the visual appeal of the sculpture. Glow? Warp?
+-->
